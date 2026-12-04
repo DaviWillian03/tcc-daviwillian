@@ -1,6 +1,6 @@
 # Detecção de desinformação nas eleições presidenciais brasileiras
 
-Código do TCC "Análise comparativa de algoritmos de aprendizado de máquina para detecção de desinformação nas eleições presidenciais brasileiras".
+TCC "Análise comparativa de algoritmos de aprendizado de máquina para detecção de desinformação nas eleições presidenciais brasileiras".
 
 - Aluno: Davi Willian Silva de Paula
 - Orientador: Paulo Henrique Rodrigues

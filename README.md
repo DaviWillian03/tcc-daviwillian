@@ -28,9 +28,3 @@ com conteúdo das eleições presidenciais de 2022.
 | `notebooks/08_linhas_de_base.ipynb` | Linhas de base (trivial, aleatória, regressão logística) e quase-duplicatas entre bases |
 
 As bases de dados não ficam no repositório. Elas são guardadas no Google Drive, na pasta `TCC/dados`.
-
-## Como reproduzir
-
-1. Abra o notebook no Google Colab (Arquivo > Abrir notebook > GitHub).
-2. Execute os notebooks na ordem numérica.
-3. Todos os sorteios usam a semente 42.
